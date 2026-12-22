@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node
+node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Data (large/raw/generated)
+datasets/raw/
+datasets/processed/*.csv
+datasets/processed/*.db
+datasets/processed/*.sqlite
+*.db
+*.sqlite
+*.sqlite3
+
+# Build/cache
+dist/
+build/
+*.log
+.DS_Store
+Thumbs.db
