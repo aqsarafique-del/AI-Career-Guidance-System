@@ -22,6 +22,8 @@ frontend/.vite/
 # Data (large/raw/generated)
 datasets/raw/
 datasets/processed/*.csv
+datasets/processed/career_graph.json
+datasets/processed/graph_stats.json
 datasets/processed/*.db
 datasets/processed/*.sqlite
 *.db
