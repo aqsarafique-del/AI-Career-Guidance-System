@@ -10,7 +10,11 @@ export default function Layout() {
         <nav className="flex gap-4 items-center">
           {user ? (
             <>
-              <span className="text-sm text-gray-600">{user.name}</span>
+              <Link to="/questionnaire" className="text-sm">Questionnaire</Link>
+              <Link to="/profile" className="text-sm">Profile</Link>
+              <Link to="/careers" className="text-sm">Careers</Link>
+              <Link to="/pathways" className="text-sm">Pathways</Link>
+              <Link to="/recommendations" className="text-sm">Recommendations</Link>
               <button onClick={logout} className="text-sm text-red-600">Logout</button>
             </>
           ) : (

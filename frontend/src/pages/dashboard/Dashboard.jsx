@@ -10,6 +10,8 @@ export default function Dashboard() {
         <Link to="/questionnaire" className="bg-white p-6 rounded shadow hover:shadow-md">Questionnaire</Link>
         <Link to="/profile" className="bg-white p-6 rounded shadow hover:shadow-md">Profile</Link>
         <Link to="/careers" className="bg-white p-6 rounded shadow hover:shadow-md">Explore Careers</Link>
+        <Link to="/pathways" className="bg-white p-6 rounded shadow hover:shadow-md">Pathways</Link>
+        <Link to="/recommendations" className="bg-white p-6 rounded shadow hover:shadow-md">Recommendations</Link>
       </div>
     </div>
   )

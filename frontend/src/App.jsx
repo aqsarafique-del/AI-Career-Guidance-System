@@ -6,6 +6,10 @@ import Register from './pages/auth/Register'
 import Dashboard from './pages/dashboard/Dashboard'
 import Questionnaire from './pages/questionnaire/Questionnaire'
 import Profile from './pages/profile/Profile'
+import Recommendations from './pages/recommendations/Recommendations'
+import Careers from './pages/careers/Careers'
+import CareerDetail from './pages/careers/CareerDetail'
+import Pathways from './pages/pathways/Pathways'
 import NotFound from './pages/NotFound'
 
 export default function App() {
@@ -19,6 +23,10 @@ export default function App() {
           <Route path="/dashboard" element={<ProtectedRoute><Dashboard /></ProtectedRoute>} />
           <Route path="/questionnaire" element={<ProtectedRoute><Questionnaire /></ProtectedRoute>} />
           <Route path="/profile" element={<ProtectedRoute><Profile /></ProtectedRoute>} />
+          <Route path="/recommendations" element={<ProtectedRoute><Recommendations /></ProtectedRoute>} />
+          <Route path="/careers" element={<ProtectedRoute><Careers /></ProtectedRoute>} />
+          <Route path="/careers/:careerId" element={<ProtectedRoute><CareerDetail /></ProtectedRoute>} />
+          <Route path="/pathways" element={<ProtectedRoute><Pathways /></ProtectedRoute>} />
           <Route path="*" element={<NotFound />} />
         </Route>
       </Routes>
