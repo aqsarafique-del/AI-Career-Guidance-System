@@ -6,4 +6,3 @@ router = APIRouter()
 @router.get("/api/health")
 def health():
     return {"status": "ok"}
-PYEOF_PLACEHOLDER = None

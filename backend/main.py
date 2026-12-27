@@ -29,4 +29,3 @@ app.add_middleware(
 
 for r in (health_router, auth_router, profile_router, questionnaire_router, careers_router, recommendations_router, pathways_router):
     app.include_router(r)
-PYEOF_PLACEHOLDER = None

@@ -52,4 +52,3 @@ def create_recommendations(profile: StudentProfileCreate = None, user: User = De
 def history(user: User = Depends(get_current_user), db: Session = Depends(get_db)):
     rows = db.query(RecommendationHistory).filter(RecommendationHistory.user_id == user.id).order_by(RecommendationHistory.created_at.desc()).all()
     return {"items": [r.result for r in rows]}
-PYEOF_PLACEHOLDER = None

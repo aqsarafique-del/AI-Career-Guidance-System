@@ -82,4 +82,3 @@ class StudentProfile(Base):
     @work_styles_list.setter
     def work_styles_list(self, v):
         self._set_list("work_styles", v)
-PYEOF_PLACEHOLDER = None

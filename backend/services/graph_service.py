@@ -28,4 +28,3 @@ def get_graph() -> Optional[CareerKnowledgeGraph]:
     except Exception:
         _GRAPH = None
     return _GRAPH
-PYEOF_PLACEHOLDER = None

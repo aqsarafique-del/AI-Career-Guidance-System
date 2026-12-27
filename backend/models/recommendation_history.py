@@ -27,4 +27,3 @@ class RecommendationHistory(Base):
     @result.setter
     def result(self, value):
         self.result_data = json.dumps(value or {})
-PYEOF_PLACEHOLDER = None

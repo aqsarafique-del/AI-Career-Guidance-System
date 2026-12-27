@@ -20,4 +20,3 @@ class User(Base):
 
     profile = relationship("StudentProfile", back_populates="user", uselist=False, cascade="all, delete-orphan")
     recommendation_history = relationship("RecommendationHistory", back_populates="user", cascade="all, delete-orphan")
-PYEOF_PLACEHOLDER = None

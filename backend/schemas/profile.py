@@ -49,4 +49,3 @@ class StudentProfileResponse(BaseModel):
                     except Exception:
                         data[f] = []
         return data
-PYEOF_PLACEHOLDER = None

@@ -75,4 +75,3 @@ def get_career(career_id: str):
     if detail is None:
         raise HTTPException(status_code=404, detail="Career not found")
     return detail
-PYEOF_PLACEHOLDER = None

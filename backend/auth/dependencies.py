@@ -25,4 +25,3 @@ def require_role(role: str):
             raise HTTPException(status_code=status.HTTP_403_FORBIDDEN, detail="Insufficient permissions")
         return user
     return checker
-PYEOF_PLACEHOLDER = None

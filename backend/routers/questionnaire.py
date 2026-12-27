@@ -38,4 +38,3 @@ def submit_questionnaire(data: StudentProfileCreate, user: User = Depends(get_cu
     db.commit()
     db.refresh(p)
     return p
-PYEOF_PLACEHOLDER = None

@@ -39,4 +39,3 @@ def update_profile(data: StudentProfileCreate, user: User = Depends(get_current_
     db.commit()
     db.refresh(p)
     return p
-PYEOF_PLACEHOLDER = None

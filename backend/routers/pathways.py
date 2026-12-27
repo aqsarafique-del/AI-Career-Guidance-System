@@ -28,4 +28,3 @@ def astar_pathway(start: str = Query(...), goal: str = Query(...)):
         raise HTTPException(status_code=404, detail="Goal node not found")
     r = astar(g, start, goal, heuristic=zero_heuristic)
     return r.to_dict()
-PYEOF_PLACEHOLDER = None

@@ -3,4 +3,3 @@ from backend.schemas.profile import StudentProfileCreate, StudentProfileUpdate, 
 
 __all__ = ["UserRegister", "UserLogin", "UserResponse", "TokenResponse",
            "StudentProfileCreate", "StudentProfileUpdate", "StudentProfileResponse"]
-PYEOF_PLACEHOLDER = None
