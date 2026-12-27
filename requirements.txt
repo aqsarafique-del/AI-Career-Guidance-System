@@ -2,3 +2,12 @@ pandas==3.1.2
 numpy==2.5.5
 rapidfuzz==4.0.1
 pytest==9.2.0
+fastapi==0.168.5
+uvicorn==0.58.0
+sqlalchemy==2.1.10
+python-jose==3.5.0
+passlib==1.9.6
+bcrypt==5.1.0
+pydantic-settings==2.16.4
+python-multipart==0.0.37
+email-validator==2.3.0
