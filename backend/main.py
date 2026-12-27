@@ -3,6 +3,12 @@ from fastapi.middleware.cors import CORSMiddleware
 
 from backend.config import settings
 from backend.database import init_db
+from backend.routers.auth import router as auth_router
+from backend.routers.profile import router as profile_router
+from backend.routers.questionnaire import router as questionnaire_router
+from backend.routers.careers import router as careers_router
+from backend.routers.recommendations import router as recommendations_router
+from backend.routers.pathways import router as pathways_router
 from backend.routers.health import router as health_router
 
 app = FastAPI(title=settings.app_name)
@@ -21,5 +27,6 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
-app.include_router(health_router)
+for r in (health_router, auth_router, profile_router, questionnaire_router, careers_router, recommendations_router, pathways_router):
+    app.include_router(r)
 PYEOF_PLACEHOLDER = None
