@@ -24,6 +24,17 @@ export default function Pathways() {
     } catch (e) { setError(e.response?.data?.detail || 'A* failed') }
   }
 
+  const renderPath = (r, algo) => {
+    if (!r) return null
+    return (
+      <div className="bg-white p-4 rounded shadow mt-4">
+        <h2 className="font-semibold">{algo}</h2>
+        <p className="text-sm">Found: {r.found} · Path: {(r.path || []).join(' → ')}</p>
+        <p className="text-sm">Cost: {r.total_cost ?? '—'}</p>
+      </div>
+    )
+  }
+
   return (
     <div>
       <h1 className="text-2xl font-bold mb-4">Pathway Exploration</h1>
@@ -36,8 +47,8 @@ export default function Pathways() {
         </div>
       </div>
       {error && <p className="text-red-600 mt-4">{error}</p>}
-      {bfs && <pre className="bg-gray-100 p-4 rounded mt-4 overflow-auto">{JSON.stringify(bfs, null, 2)}</pre>}
-      {astar && <pre className="bg-gray-100 p-4 rounded mt-4 overflow-auto">{JSON.stringify(astar, null, 2)}</pre>}
+      {bfs && renderPath(bfs, 'BFS')}
+      {astar && renderPath(astar, 'A*')}
     </div>
   )
 }

@@ -15,7 +15,7 @@ router = APIRouter(prefix="/api/auth", tags=["auth"])
 def register(data: UserRegister, db: Session = Depends(get_db)):
     if db.query(User).filter(User.email == data.email).first():
         raise HTTPException(status_code=400, detail="Email already registered")
-    user = User(name=data.name, email=data.email, hashed_password=hash_password(data.password), role=data.role)
+    user = User(name=data.name, email=data.email, hashed_password=hash_password(data.password), role="student")
     db.add(user)
     db.commit()
     db.refresh(user)

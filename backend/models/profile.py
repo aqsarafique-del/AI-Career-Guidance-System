@@ -35,6 +35,21 @@ class StudentProfile(Base):
     def _set_list(self, field, value):
         setattr(self, field, json.dumps(value or []))
 
+    def to_dict(self) -> dict:
+        return {
+            "id": self.id,
+            "user_id": self.user_id,
+            "education_level": self.education_level,
+            "academic_subjects": self.academic_subjects_list,
+            "interests": self.interests_list,
+            "skills": self.skills_list,
+            "knowledge": self.knowledge_list,
+            "abilities": self.abilities_list,
+            "work_styles": self.work_styles_list,
+            "preferred_source": self.preferred_source,
+            "updated_at": self.updated_at,
+        }
+
     @property
     def academic_subjects_list(self):
         return self._get_list("academic_subjects")

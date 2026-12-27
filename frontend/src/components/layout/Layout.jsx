@@ -15,6 +15,7 @@ export default function Layout() {
               <Link to="/careers" className="text-sm">Careers</Link>
               <Link to="/pathways" className="text-sm">Pathways</Link>
               <Link to="/recommendations" className="text-sm">Recommendations</Link>
+              {user.role === 'admin' && <Link to="/admin" className="text-sm">Admin</Link>}
               <button onClick={logout} className="text-sm text-red-600">Logout</button>
             </>
           ) : (

@@ -9,6 +9,7 @@ from backend.routers.questionnaire import router as questionnaire_router
 from backend.routers.careers import router as careers_router
 from backend.routers.recommendations import router as recommendations_router
 from backend.routers.pathways import router as pathways_router
+from backend.routers.admin import router as admin_router
 from backend.routers.health import router as health_router
 
 app = FastAPI(title=settings.app_name)
@@ -17,6 +18,10 @@ app = FastAPI(title=settings.app_name)
 @app.on_event("startup")
 def on_startup():
     init_db()
+    from backend.database import SessionLocal
+    from backend.admin import create_admin_from_env
+    with SessionLocal() as db:
+        create_admin_from_env(db)
 
 
 app.add_middleware(
@@ -27,5 +32,5 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
-for r in (health_router, auth_router, profile_router, questionnaire_router, careers_router, recommendations_router, pathways_router):
+for r in (health_router, auth_router, profile_router, questionnaire_router, careers_router, recommendations_router, pathways_router, admin_router):
     app.include_router(r)
