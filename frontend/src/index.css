@@ -1,1 +1,16 @@
 @import "tailwindcss";
+
+@theme {
+  --color-teal-primary: #0F766E;
+  --color-teal-accent: #14B8A6;
+  --color-teal-light: #CCFBF1;
+  --color-teal-bg: #F5FAF9;
+  --color-text-main: #1E293B;
+  --color-text-secondary: #64748B;
+  --color-border: #E2E8F0;
+}
+
+body {
+  background-color: var(--color-teal-bg);
+  color: var(--color-text-main);
+}

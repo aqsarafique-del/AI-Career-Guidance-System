@@ -30,6 +30,10 @@ datasets/processed/*.sqlite
 *.sqlite
 *.sqlite3
 
+# Playwright
+frontend/playwright-report/
+frontend/test-results/
+
 # Build/cache
 dist/
 build/
